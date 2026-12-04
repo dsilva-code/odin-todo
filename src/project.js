@@ -1,7 +1,8 @@
 import { myTodo } from "./todo.js";
 
 class myProject {
-    constructor() {
+    constructor(projectName) {
+        this.projectName = projectName;
         this.todoList = [];
     }
 
