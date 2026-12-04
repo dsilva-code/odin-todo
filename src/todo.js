@@ -6,3 +6,5 @@ class myTodo {
         this.priority = priority;
     }
 }
+
+export {myTodo};
