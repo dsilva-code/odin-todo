@@ -23,5 +23,4 @@ console.log(defaultProject);
 let currentProject = document.getElementById("cur");
 currentProject.textContent = "Current Project: " + defaultProject.projectName;
 
-createProject("test");
-
+createProject(allProjects);
