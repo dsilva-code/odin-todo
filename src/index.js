@@ -1,6 +1,7 @@
 import "./styles.css";
 import { myProject } from "./logicJS/project.js";
 import { createProject } from "./navJS/createProject.js";
+import { viewAllProjects } from "./navJS/viewProjects.js";
 
 class allProject {
     constructor() {
@@ -24,3 +25,4 @@ let currentProject = document.getElementById("cur");
 currentProject.textContent = "Current Project: " + defaultProject.projectName;
 
 createProject(allProjects);
+viewAllProjects(allProjects);
