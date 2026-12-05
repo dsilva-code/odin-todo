@@ -1,5 +1,6 @@
 import "./styles.css";
-import { myProject } from "./project.js";
+import { myProject } from "./logicJS/project.js";
+import { createProject } from "./navJS/createProject.js";
 
 class allProject {
     constructor() {
@@ -16,11 +17,11 @@ const allProjects = new allProject();
 
 
 let defaultProject = allProjects.newProject("Default");
-defaultProject.newTodo("Yo", "what", "what", "what");
 console.log(defaultProject);
 
 
 let currentProject = document.getElementById("cur");
 currentProject.textContent = "Current Project: " + defaultProject.projectName;
 
+createProject("test");
 
