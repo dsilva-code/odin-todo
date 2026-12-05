@@ -5,10 +5,16 @@ function viewAllProjects (allProjects) {
 
     viewButton.addEventListener("click", () => {
         for (const project of allProjects.allProjects) {
+
             const newProject = document.createElement("li");
-            projectList.appendChild(newProject);
             newProject.textContent = project.projectName;
+            const deleteButton = document.createElement("button");
+            deleteButton.textContent = "Delete";
+            deleteButton.id = "delete";
+            projectList.appendChild(newProject);
+            newProject.appendChild(deleteButton);
         }
+
         viewForm.showModal();
     });
 

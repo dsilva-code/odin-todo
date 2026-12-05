@@ -14,4 +14,4 @@ class myProject {
 
 }
 
-export {myProject};
+export {myProject}
