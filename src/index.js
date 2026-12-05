@@ -13,16 +13,24 @@ class allProject {
         this.allProjects.push(p);
         return p;
     }
+
+    removeProject(deletedProject) {
+        const byName = this.allProjects.findIndex((project) => project.projectName === deletedProject);
+        
+        if (byName !== -1) {
+            this.allProjects.splice(byName, 1);
+        }
+    }
 };
 const allProjects = new allProject();
 
 
 let defaultProject = allProjects.newProject("Default");
-console.log(defaultProject);
-
 
 let currentProject = document.getElementById("cur");
 currentProject.textContent = "Current Project: " + defaultProject.projectName;
 
 createProject(allProjects);
 viewAllProjects(allProjects);
+
+console.log(allProjects);
