@@ -10,7 +10,7 @@ function viewAllProjects (allProjects) {
             newProject.textContent = project.projectName;
             const deleteButton = document.createElement("button");
             deleteButton.textContent = "Delete";
-            deleteButton.id = "delete";
+            deleteButton.classList.add("delete");
             projectList.appendChild(newProject);
             newProject.appendChild(deleteButton);
         }
