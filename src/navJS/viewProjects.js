@@ -12,11 +12,17 @@ function viewAllProjects (allProjects) {
             const newProject = document.createElement("li");
             newProject.textContent = project.projectName;
 
+            const selectButton = document.createElement("button")
+            selectButton.textContent = "Select";
+            selectButton.classList.add("select");
+
             const deleteButton = document.createElement("button");
             deleteButton.textContent = "Delete";
             deleteButton.classList.add("delete");
             projectList.appendChild(newProject);
+            newProject.appendChild(selectButton);
             newProject.appendChild(deleteButton);
+            
         }
 
         viewForm.showModal();
@@ -26,7 +32,8 @@ function viewAllProjects (allProjects) {
         const deleteBtn = event.target.closest(".delete");
         if(!deleteBtn || !projectList.contains(deleteBtn)) return;
         const deleteProject = event.target.parentElement.textContent;
-        const deleteProjectName = deleteProject.slice(0, deleteProject.length - 6);
+        const deleteProjectName = deleteProject.slice(0, deleteProject.length - 12);
+
         allProjects.removeProject(deleteProjectName); //Uses the function to successfully remove the project from the list
         deleteBtn.parentElement.remove();
 
