@@ -1,7 +1,5 @@
 import { myProject } from "./project.js";
 
-
-
 class allProject {
     constructor() {
         this.allProjects = [];

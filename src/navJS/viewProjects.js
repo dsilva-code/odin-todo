@@ -4,8 +4,6 @@ function viewAllProjects (allProjects) {
     const projectList = document.getElementById("list");
     const viewButton = document.getElementById("viewAll");
     
-    
-
     viewButton.addEventListener("click", () => {
         for (const project of allProjects.allProjects) {
 

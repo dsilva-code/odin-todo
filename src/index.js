@@ -2,6 +2,7 @@ import "./styles.css";
 import { createProject } from "./navJS/createProject.js";
 import { viewAllProjects } from "./navJS/viewProjects.js";
 import { allProject } from "./logicJS/allProjects";
+import { addTodo } from "./navJS/addTodo.js";
 
 const allProjects = new allProject();
 
@@ -13,6 +14,7 @@ currentProject.textContent = "Current Project: " + defaultProject.projectName;
 
 createProject(allProjects);
 viewAllProjects(allProjects);
+addTodo(allProjects);
 
 
 

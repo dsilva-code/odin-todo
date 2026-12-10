@@ -11,7 +11,7 @@
         <a id="cur">Current Project:</a>
         <a id="viewAll">View All Projects</a>
         <a id="createProject">Create Project</a>
-        <a>Add Todo</a>
+        <a id="addTodo">Add Todo</a>
     </div>
 
     <dialog id="project-dialog">
@@ -28,6 +28,33 @@
         <ul id="list">
 
         </ul>
+    </dialog>
+
+    <dialog id="todo-dialog">
+        <form id="todoForm">
+            <label for="todo-title">Todo Title: </label>
+            <input id="todo-title" type="text" required>
+            <br>
+            <label for="todo-desc">Todo Description: </label>
+            <input id="todo-desc" type="text" required>
+            <br>
+            <label for="todo-due">Todo Due Date: </label>
+            <input id="todo-due" type="date" required>
+            <br>
+            <label for="todo-title">Todo Title: </label>
+            <input id="todo-title" type="text" required>
+            <br>
+            <label for="todo-priority">Todo Priority: </label>
+            <select id="todo-priority">
+                <option>Select Priority: </option>
+                <option value="high">High</option>
+                <option value="mid">Mid</option>
+                <option value="low">Low</option>
+            </select>
+            <br>
+            <button type="submit" value="confirm">Save</button>
+            <button type="button" id="cancel-todo-btn">Cancel</button>
+        </form>
     </dialog>
 </body>
 </html>
