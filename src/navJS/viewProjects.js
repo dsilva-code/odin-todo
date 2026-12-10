@@ -29,20 +29,25 @@ function viewAllProjects (allProjects) {
     });
 
     projectList.addEventListener("click", (event) => {
-        const selectBtn = event.target.closest(".select");
-        console.log(selectBtn);
-
-    });
-    
-
-    projectList.addEventListener("click", (event) => {
         const deleteBtn = event.target.closest(".delete");
-        if(!deleteBtn || !projectList.contains(deleteBtn)) return;
-        const deleteProject = event.target.parentElement.textContent;
-        const deleteProjectName = deleteProject.slice(0, deleteProject.length - 12);
 
-        allProjects.removeProject(deleteProjectName); //Uses the function to successfully remove the project from the list
-        deleteBtn.parentElement.remove();
+        if(deleteBtn) {
+            const deleteProject = event.target.parentElement.textContent;
+            const deleteProjectName = deleteProject.slice(0, deleteProject.length - 12);
+
+            allProjects.removeProject(deleteProjectName); //Uses the function to successfully remove the project from the list
+            deleteBtn.parentElement.remove();
+        }
+
+        const selectBtn = event.target.closest(".select");
+
+        if(selectBtn) {
+            const curProject = event.target.parentElement.textContent;
+            const curProjectName = curProject.slice(0, curProject.length - 12);
+            console.log(curProjectName);
+            let currentProject = document.getElementById("cur");
+            currentProject.textContent = "Current Project: " + curProjectName;
+        }
 
     });
 
