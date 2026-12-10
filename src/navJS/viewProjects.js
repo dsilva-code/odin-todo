@@ -1,4 +1,4 @@
-import { deleteProject } from "../logicJS/deleteProject";
+
 function viewAllProjects (allProjects) {
     const viewForm = document.getElementById("view-dialog");
     const projectList = document.getElementById("list");
@@ -27,6 +27,13 @@ function viewAllProjects (allProjects) {
 
         viewForm.showModal();
     });
+
+    projectList.addEventListener("click", (event) => {
+        const selectBtn = event.target.closest(".select");
+        console.log(selectBtn);
+
+    });
+    
 
     projectList.addEventListener("click", (event) => {
         const deleteBtn = event.target.closest(".delete");
