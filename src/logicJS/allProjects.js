@@ -18,6 +18,11 @@ class allProject {
             this.allProjects.splice(byName, 1);
         }
     }
+
+    addTodo(projectName, todoTitle, todoDesc, todoDue, todoPriority) {
+        const byName = this.allProjects.findIndex((project) => project.projectName === projectName);
+        this.allProjects[byName].newTodo(todoTitle, todoDesc, todoDue, todoPriority);
+    }
 };
 
 export {allProject}

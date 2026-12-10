@@ -7,7 +7,7 @@ import { addTodo } from "./navJS/addTodo.js";
 const allProjects = new allProject();
 
 
-let defaultProject = allProjects.newProject("Default");
+const defaultProject = allProjects.newProject("Default");
 
 let currentProject = document.getElementById("cur");
 currentProject.textContent = "Current Project: " + defaultProject.projectName;
@@ -15,6 +15,3 @@ currentProject.textContent = "Current Project: " + defaultProject.projectName;
 createProject(allProjects);
 viewAllProjects(allProjects);
 addTodo(allProjects);
-
-
-
