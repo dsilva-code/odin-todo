@@ -2,7 +2,7 @@ import "./styles.css";
 import { myProject } from "./logicJS/project.js";
 import { createProject } from "./navJS/createProject.js";
 import { viewAllProjects } from "./navJS/viewProjects.js";
-import { deleteProject } from "./logicJS/deleteProject.js";
+
 
 class allProject {
     constructor() {
@@ -33,4 +33,6 @@ currentProject.textContent = "Current Project: " + defaultProject.projectName;
 
 createProject(allProjects);
 viewAllProjects(allProjects);
-deleteProject()
+
+
+

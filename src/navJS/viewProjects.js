@@ -1,13 +1,17 @@
+import { deleteProject } from "../logicJS/deleteProject";
 function viewAllProjects (allProjects) {
-    let viewForm = document.getElementById("view-dialog");
-    let projectList = document.getElementById("list");
-    let viewButton = document.getElementById("viewAll");
+    const viewForm = document.getElementById("view-dialog");
+    const projectList = document.getElementById("list");
+    const viewButton = document.getElementById("viewAll");
+    
+    
 
     viewButton.addEventListener("click", () => {
         for (const project of allProjects.allProjects) {
 
             const newProject = document.createElement("li");
             newProject.textContent = project.projectName;
+
             const deleteButton = document.createElement("button");
             deleteButton.textContent = "Delete";
             deleteButton.classList.add("delete");
@@ -18,10 +22,19 @@ function viewAllProjects (allProjects) {
         viewForm.showModal();
     });
 
+    projectList.addEventListener("click", (event) => {
+        const deleteBtn = event.target.closest(".delete");
+        if(!deleteBtn || !projectList.contains(deleteBtn)) return;
+        const deleteProject = event.target.parentElement.textContent;
+        const deleteProjectName = deleteProject.slice(0, deleteProject.length - 6);
+        allProjects.removeProject(deleteProjectName); //Uses the function to successfully remove the project from the list
+        deleteBtn.parentElement.remove();
+
+    });
+
     viewForm.addEventListener("close", () => {
         projectList.replaceChildren()
     });
-
 
 };
 
