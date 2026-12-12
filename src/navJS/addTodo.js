@@ -1,4 +1,4 @@
-
+import { displayTodo } from "../displayJs/displayTodos";
 function addTodo (allProjects) {
     const todoDialog = document.getElementById("todo-dialog");
     const todoButton = document.getElementById("addTodo");
@@ -22,6 +22,7 @@ function addTodo (allProjects) {
         const todoPriority = document.getElementById("todo-priority");
 
         allProjects.addTodo(currentProjectName, todoTitle.value, todoDesc.value, todoDue.value, todoPriority.value);
+        displayTodo(allProjects);
     });
 
     cancelButton.addEventListener("click", () => {

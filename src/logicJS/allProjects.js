@@ -23,6 +23,11 @@ class allProject {
         const byName = this.allProjects.findIndex((project) => project.projectName === projectName);
         this.allProjects[byName].newTodo(todoTitle, todoDesc, todoDue, todoPriority);
     }
+
+    getTodoList(projectName) {
+        const byName = this.allProjects.findIndex((project) => project.projectName === projectName);
+        return this.allProjects[byName].todoList;
+    };
 };
 
 export {allProject}
