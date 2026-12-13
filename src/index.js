@@ -18,4 +18,4 @@ createProject(allProjects);
 viewAllProjects(allProjects);
 addTodo(allProjects);
 displayTodo(allProjects);
-todoButtons()
+todoButtons(allProjects)

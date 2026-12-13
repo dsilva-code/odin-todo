@@ -19,13 +19,14 @@ function displayTodo(allProjects) {
         todoSelect.classList.add("todoSelect");
         todoDone.textContent = "Finished";
         todoDone.classList.add("todoFinished");
-    
+        htmlTodo.id = htmlList.children.length;
 
         htmlList.appendChild(htmlTodo);
         htmlTodo.appendChild(todoSelect);
         htmlTodo.appendChild(todoDone);
     });
 
+    
 }
 
 export {displayTodo}

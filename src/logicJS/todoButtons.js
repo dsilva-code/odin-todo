@@ -1,4 +1,5 @@
-function todoButtons () {
+import { editTodo } from "./editTodo";
+function todoButtons (allProjects) {
     const htmlList = document.getElementById("todoList");
 
     htmlList.addEventListener("click", (event) => {
@@ -7,6 +8,7 @@ function todoButtons () {
 
         if(todoSelect) {
             console.log("test");
+            editTodo(allProjects);
         }
 
         if(todoFinished) {

@@ -1,5 +1,4 @@
 import { displayTodo } from "../displayJs/displayTodos";
-import { todoButtons } from "../logicJS/todoButtons";
 
 function viewAllProjects (allProjects) {
     const viewForm = document.getElementById("view-dialog");
