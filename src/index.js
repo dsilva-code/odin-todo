@@ -4,6 +4,7 @@ import { viewAllProjects } from "./navJS/viewProjects.js";
 import { allProject } from "./logicJS/allProjects";
 import { addTodo } from "./navJS/addTodo.js";
 import { displayTodo } from "./displayJs/displayTodos.js";
+import { todoButtons } from "./logicJS/todoButtons.js";
 
 const allProjects = new allProject();
 
@@ -17,3 +18,4 @@ createProject(allProjects);
 viewAllProjects(allProjects);
 addTodo(allProjects);
 displayTodo(allProjects);
+todoButtons()

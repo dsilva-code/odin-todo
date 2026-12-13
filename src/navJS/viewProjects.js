@@ -1,4 +1,5 @@
 import { displayTodo } from "../displayJs/displayTodos";
+import { todoButtons } from "../logicJS/todoButtons";
 
 function viewAllProjects (allProjects) {
     const viewForm = document.getElementById("view-dialog");
@@ -18,6 +19,7 @@ function viewAllProjects (allProjects) {
             const deleteButton = document.createElement("button");
             deleteButton.textContent = "Delete";
             deleteButton.classList.add("delete");
+
             projectList.appendChild(newProject);
             newProject.appendChild(selectButton);
             newProject.appendChild(deleteButton);
@@ -47,6 +49,7 @@ function viewAllProjects (allProjects) {
             let currentProject = document.getElementById("cur");
             currentProject.textContent = "Current Project: " + curProjectName;
             displayTodo(allProjects);
+            
         }
 
     });

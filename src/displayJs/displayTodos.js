@@ -12,9 +12,20 @@ function displayTodo(allProjects) {
     todoList.forEach(element => {
         const htmlTodo = document.createElement("li");
         htmlTodo.textContent = element.title + " " + element.description + " " + element.dueDate +  " "  + element.priority;
+
+        const todoSelect = document.createElement("button");
+        const todoDone = document.createElement("button");
+        todoSelect.textContent = "Select";
+        todoSelect.classList.add("todoSelect");
+        todoDone.textContent = "Finished";
+        todoDone.classList.add("todoFinished");
+    
+
         htmlList.appendChild(htmlTodo);
-        
+        htmlTodo.appendChild(todoSelect);
+        htmlTodo.appendChild(todoDone);
     });
+
 }
 
 export {displayTodo}
