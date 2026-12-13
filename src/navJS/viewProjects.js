@@ -1,3 +1,4 @@
+import { displayTodo } from "../displayJs/displayTodos";
 
 function viewAllProjects (allProjects) {
     const viewForm = document.getElementById("view-dialog");
@@ -42,9 +43,10 @@ function viewAllProjects (allProjects) {
         if(selectBtn) {
             const curProject = event.target.parentElement.textContent;
             const curProjectName = curProject.slice(0, curProject.length - 12);
-            console.log(curProjectName);
+            
             let currentProject = document.getElementById("cur");
             currentProject.textContent = "Current Project: " + curProjectName;
+            displayTodo(allProjects);
         }
 
     });
