@@ -28,6 +28,10 @@ class allProject {
         const byName = this.allProjects.findIndex((project) => project.projectName === projectName);
         return this.allProjects[byName].todoList;
     };
+
+    editTodoList(projectName, todoLoc) {
+        
+    };
 };
 
 export {allProject}

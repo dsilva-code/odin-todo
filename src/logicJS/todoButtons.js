@@ -5,9 +5,11 @@ function todoButtons (allProjects) {
     htmlList.addEventListener("click", (event) => {
         const todoSelect = event.target.closest(".todoSelect");
         const todoFinished = event.target.closest(".todoFinished");
+        const todoID = event.target.parentElement.id; //Get the parent element ID
+        
 
         if(todoSelect) {
-            console.log("test");
+            
             editTodo(allProjects);
         }
 
