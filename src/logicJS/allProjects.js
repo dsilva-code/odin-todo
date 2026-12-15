@@ -32,6 +32,10 @@ class allProject {
     editTodoList(projectName, todoLoc) {
         
     };
+
+    deleteTodo(projectName, todoLoc) {
+
+    }
 };
 
 export {allProject}

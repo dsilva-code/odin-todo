@@ -9,6 +9,10 @@ function editTodo(allProjects) {
         todoEditForm.reset();
         todoEditDialog.close("cancel");
     });
+
+    todoEditForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+    });
 }
 
 export {editTodo}
