@@ -1,5 +1,5 @@
 import { displayTodo } from "../displayJs/displayTodos";
-
+import { saveLocal } from "../storageJS/localStorage";
 function viewAllProjects (allProjects) {
     const viewForm = document.getElementById("view-dialog");
     const projectList = document.getElementById("list");
@@ -37,6 +37,7 @@ function viewAllProjects (allProjects) {
 
             allProjects.removeProject(deleteProjectName); //Uses the function to successfully remove the project from the list
             deleteBtn.parentElement.remove();
+            saveLocal(allProjects);
         }
 
         const selectBtn = event.target.closest(".select");

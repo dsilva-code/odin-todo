@@ -1,3 +1,4 @@
+import { saveLocal } from "../storageJS/localStorage";
 function createProject(allProjects) {
     const createButton = document.getElementById("createProject");
     const projectDialog = document.getElementById("project-dialog")
@@ -13,6 +14,7 @@ function createProject(allProjects) {
         event.preventDefault();
 
         let newProject = allProjects.newProject(newProjectName.value);
+        saveLocal(allProjects);
     });
 
     cancelButton.addEventListener("click", () => {

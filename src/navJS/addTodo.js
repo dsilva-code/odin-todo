@@ -1,4 +1,5 @@
 import { displayTodo } from "../displayJs/displayTodos";
+import { saveLocal } from "../storageJS/localStorage";
 function addTodo (allProjects) {
     const todoDialog = document.getElementById("todo-dialog");
     const todoButton = document.getElementById("addTodo");
@@ -23,6 +24,7 @@ function addTodo (allProjects) {
 
         allProjects.addTodo(currentProjectName, todoTitle.value, todoDesc.value, todoDue.value, todoPriority.value);
         displayTodo(allProjects);
+        saveLocal(allProjects);
     });
 
     cancelButton.addEventListener("click", () => {

@@ -1,4 +1,6 @@
 import { editTodo } from "./editTodo";
+import { deleteTodo } from "./deleteTodo";
+import { saveLocal } from "../storageJS/localStorage";
 function todoButtons (allProjects) {
     const htmlList = document.getElementById("todoList");
 
@@ -9,12 +11,14 @@ function todoButtons (allProjects) {
         
 
         if(todoSelect) {
-            
-            editTodo(allProjects);
+            editTodo(allProjects, todoID);
+            saveLocal(allProjects);
         }
 
         if(todoFinished) {
-            console.log("test");
+            event.target.parentElement.remove();
+            deleteTodo(allProjects, todoID);
+            saveLocal(allProjects);
         }
     });
 }
